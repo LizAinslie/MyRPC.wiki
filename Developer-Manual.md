@@ -12,4 +12,9 @@ yarn
 That easy!
 
 ## Developing
-There's not really much else... Just try to follow are code style and you will be OK.
+### Building Distribution Packages:
+To build distribution packages on an OS, you need to launch that OS, then run
+```bash
+yarn make
+```
+If there are any errors, put them in [a Hastebin](https://h.railrunner16.me) and send them to me on the support Discord.
