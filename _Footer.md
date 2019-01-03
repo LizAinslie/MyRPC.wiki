@@ -1,0 +1,1 @@
+[![](https://img.shields.io/travis/com/MyRPC/MyRPC.svg?style=flat-square)](https://travis-ci.com/MyRPC/MyRPC)
