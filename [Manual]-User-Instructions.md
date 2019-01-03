@@ -10,6 +10,7 @@
 - **Small Image Text:** The text that pops up when you hover over the small image.
 - **Large Image:** The image that you want to display in the large image slot.
 - **Small Image:** The image that you want to display in the small image slot.
+- **Discord App ID:** The app ID from the discord developers documentation. (read [this article]() to learn how to get this) If you do not know what this is, **LEAVE IT ALONE**.
 
 Press `Make It So!` to activate your new presence.
 
