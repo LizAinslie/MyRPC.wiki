@@ -14,4 +14,5 @@
 Press `Make It So!` to activate your new presence.
 
 ## Exiting the App:
-To exit the app on Windows, open the system tray, right-click on the MyRPC icon, and click `Exit MyRPC`. On MacOS or Linux, exit the app as usual.
+1. Open the system tray, right-click on the MyRPC icon, and click `Close MyRPC`. (Windows only) 
+2. Click the `Actions` menu, then click `Exit MyRPC`. (Any platform)
