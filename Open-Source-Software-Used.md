@@ -1,5 +1,5 @@
 ### App Framework:
-**[Electron](https://electronjs.org/)
+**[Electron](https://electronjs.org/)**
 
 ### Electron-Related Frameworks/Libraries:
 - [electron-forge](https://github.com/electron-userland/electron-forge)
